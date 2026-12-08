@@ -1,0 +1,24 @@
+# Compiled simulation binaries (rebuild with: g++ -O2 particlesim.cpp -o partsim)
+partsim
+*.o
+*.out
+
+# Simulation output files
+captured*.txt
+constants*.txt
+distribution*.txt
+
+# PBS job logs (jobname.oJOBID / jobname.eJOBID)
+*.o[0-9]*
+*.e[0-9]*
+
+# MATLAB autosave and backup files
+*.asv
+*.m~
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
